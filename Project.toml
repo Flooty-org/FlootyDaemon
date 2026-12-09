@@ -1,0 +1,14 @@
+name = "FlootyDaemon"
+uuid = "7c1d8f2a-4b6e-4f1a-9c2d-2e5f6a7b8c9d"
+version = "0.1.0"
+
+[deps]
+FlootyCore = "3ce61351-72ed-44ec-8032-8eb5e2b0efae"
+HTTP = "cd3eb016-35fb-5094-929b-558a96fad6f3"
+JSON = "682c06a0-de6a-54ab-a142-c8b1cf79cde6"
+Sockets = "6462fe0b-24de-5631-8697-dd941f90decc"
+
+[sources]
+FlootyCore = {path = "../FlootyCore"}
+
+[apps.flootyd]
